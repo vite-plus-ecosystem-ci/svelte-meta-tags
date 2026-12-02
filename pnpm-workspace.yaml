@@ -6,6 +6,10 @@ packages:
 
 minimumReleaseAge: 4320
 
+minimumReleaseAgeExclude:
+  # ecosystem-ci smoke test: freshly pinned toolchain packages
+  - '@oxc-project/*'
+
 allowBuilds:
   '@scarf/scarf': false
   esbuild: true
