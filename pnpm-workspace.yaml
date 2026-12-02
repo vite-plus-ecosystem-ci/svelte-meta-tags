@@ -40,8 +40,8 @@ catalog:
   svelte-check: ^4.7.8
   typescript: ^6.0.3
   typescript-eslint: ^8.74.0
-  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
-  vite-plus: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
+  vite-plus: 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
 overrides:
   # takumi 2.16 renamed FontSubset's `ranges`, which blume (as of 2.2.4) still reads; the docs build
   # then fails on the OG images of the Japanese pages. Drop this once blume reads the new field,
