@@ -11,6 +11,16 @@ minimumReleaseAgeExclude:
   - '@oxc-project/*'
   - '@yuku-toolchain/*'
   - yuku
+  - vite-plus
+  - '@voidzero-dev/*'
+  - oxlint
+  - '@oxlint/*'
+  - tsrs
+  - '@tsrs/*'
+  - oxfmt
+  - '@oxfmt/*'
+  - vitest
+  - '@vitest/*'
 
 allowBuilds:
   '@scarf/scarf': false
@@ -32,8 +42,8 @@ catalog:
   svelte-check: ^4.7.9
   typescript: ^6.0.3
   typescript-eslint: ^8.74.0
-  vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
-  vite-plus: 1.7.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
+  vite-plus: 0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
 overrides:
   # takumi 2.16 renamed FontSubset's `ranges`, which blume (as of 2.2.4) still reads; the docs build
   # then fails on the OG images of the Japanese pages. Drop this once blume reads the new field,
@@ -48,3 +58,8 @@ overrides:
   # extract/create API that node-pre-gyp's install/package commands use, but @vercel/nft only calls its
   # binary lookup, which never loads tar. Drop this once node-pre-gyp depends on tar 8.
   '@mapbox/node-pre-gyp>tar': ^8.1.3
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: '*'
